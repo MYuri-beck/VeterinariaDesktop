@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("VeterinariaDesktop")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+0f58a2f8c9c4bf73ffa241b3f15c02e492307a0b")]
 [assembly: System.Reflection.AssemblyProductAttribute("VeterinariaDesktop")]
 [assembly: System.Reflection.AssemblyTitleAttribute("VeterinariaDesktop")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

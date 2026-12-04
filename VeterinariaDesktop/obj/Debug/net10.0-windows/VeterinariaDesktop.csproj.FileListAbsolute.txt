@@ -62,3 +62,5 @@ C:\Users\360420\Desktop\VeterinariaDesktop\VeterinariaDesktop\bin\Debug\net10.0-
 C:\Users\360420\Desktop\VeterinariaDesktop\VeterinariaDesktop\bin\Debug\net10.0-windows\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
 C:\Users\360420\Desktop\VeterinariaDesktop\VeterinariaDesktop\obj\Debug\net10.0-windows\VeterinariaDesktop.csproj.AssemblyReference.cache
 C:\Users\360420\Desktop\VeterinariaDesktop\VeterinariaDesktop\obj\Debug\net10.0-windows\VeterinariaDesktop.Forms.FrmEditarTutor.resources
+C:\Users\360420\Desktop\VeterinariaDesktop\VeterinariaDesktop\obj\Debug\net10.0-windows\VeterinariaDesktop.sourcelink.json
+C:\Users\360420\Desktop\VeterinariaDesktop\VeterinariaDesktop\obj\Debug\net10.0-windows\VeterinariaDesktop.FrmCadastrarTutor.resources

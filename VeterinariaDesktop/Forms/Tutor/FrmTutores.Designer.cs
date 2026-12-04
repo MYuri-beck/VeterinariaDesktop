@@ -31,6 +31,7 @@ namespace VeterinariaDesktop.Forms
             tbxPesquisa = new TextBox();
             lblTitulo = new Label();
             pnlAcoes = new Panel();
+            btnCadastrar = new Button();
             btnExcluir = new Button();
             btnEditar = new Button();
             panel1 = new Panel();
@@ -54,6 +55,7 @@ namespace VeterinariaDesktop.Forms
             // 
             // btnPesquisar
             // 
+            btnPesquisar.Anchor = AnchorStyles.Top | AnchorStyles.Right;
             btnPesquisar.Location = new Point(639, 53);
             btnPesquisar.Name = "btnPesquisar";
             btnPesquisar.Size = new Size(122, 23);
@@ -64,6 +66,7 @@ namespace VeterinariaDesktop.Forms
             // 
             // tbxPesquisa
             // 
+            tbxPesquisa.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
             tbxPesquisa.Location = new Point(12, 54);
             tbxPesquisa.Name = "tbxPesquisa";
             tbxPesquisa.PlaceholderText = "Digite o nome ou CPF do tutor";
@@ -81,6 +84,7 @@ namespace VeterinariaDesktop.Forms
             // 
             // pnlAcoes
             // 
+            pnlAcoes.Controls.Add(btnCadastrar);
             pnlAcoes.Controls.Add(btnExcluir);
             pnlAcoes.Controls.Add(btnEditar);
             pnlAcoes.Dock = DockStyle.Bottom;
@@ -89,24 +93,44 @@ namespace VeterinariaDesktop.Forms
             pnlAcoes.Size = new Size(800, 77);
             pnlAcoes.TabIndex = 1;
             // 
+            // btnCadastrar
+            // 
+            btnCadastrar.Anchor = AnchorStyles.Bottom | AnchorStyles.Right;
+            btnCadastrar.AutoSize = true;
+            btnCadastrar.BackColor = Color.LightGreen;
+            btnCadastrar.Location = new Point(485, 25);
+            btnCadastrar.Name = "btnCadastrar";
+            btnCadastrar.Size = new Size(95, 27);
+            btnCadastrar.TabIndex = 7;
+            btnCadastrar.Text = "Cadastrar";
+            btnCadastrar.UseVisualStyleBackColor = false;
+            btnCadastrar.Click += btnCadastrar_Click;
+            // 
             // btnExcluir
             // 
-            btnExcluir.Location = new Point(707, 29);
+            btnExcluir.Anchor = AnchorStyles.Bottom | AnchorStyles.Right;
+            btnExcluir.AutoSize = true;
+            btnExcluir.BackColor = Color.Red;
+            btnExcluir.Location = new Point(687, 25);
             btnExcluir.Name = "btnExcluir";
-            btnExcluir.Size = new Size(81, 23);
+            btnExcluir.Size = new Size(101, 27);
             btnExcluir.TabIndex = 6;
             btnExcluir.Text = "Excluir";
-            btnExcluir.UseVisualStyleBackColor = true;
+            btnExcluir.UseVisualStyleBackColor = false;
+            btnExcluir.Click += btnCadastrar_Click;
             // 
             // btnEditar
             // 
-            btnEditar.Location = new Point(603, 29);
+            btnEditar.Anchor = AnchorStyles.Bottom | AnchorStyles.Right;
+            btnEditar.AutoSize = true;
+            btnEditar.BackColor = Color.Orange;
+            btnEditar.Location = new Point(583, 25);
             btnEditar.Name = "btnEditar";
-            btnEditar.Size = new Size(81, 23);
+            btnEditar.Size = new Size(101, 27);
             btnEditar.TabIndex = 5;
             btnEditar.Text = "Editar";
-            btnEditar.UseVisualStyleBackColor = true;
-            btnEditar.Click += btnEditar_Click;
+            btnEditar.UseVisualStyleBackColor = false;
+            btnEditar.Click += btnCadastrar_Click;
             // 
             // panel1
             // 
@@ -120,8 +144,10 @@ namespace VeterinariaDesktop.Forms
             // 
             // dgvTutores
             // 
-            dgvTutores.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            dgvTutores.Dock = DockStyle.Fill;
+            dgvTutores.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
+            dgvTutores.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
+            dgvTutores.AutoSizeRowsMode = DataGridViewAutoSizeRowsMode.AllCells;
+            dgvTutores.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.DisableResizing;
             dgvTutores.Location = new Point(0, 0);
             dgvTutores.Name = "dgvTutores";
             dgvTutores.Size = new Size(800, 273);
@@ -140,6 +166,7 @@ namespace VeterinariaDesktop.Forms
             pnlCabecalho.ResumeLayout(false);
             pnlCabecalho.PerformLayout();
             pnlAcoes.ResumeLayout(false);
+            pnlAcoes.PerformLayout();
             panel1.ResumeLayout(false);
             ((System.ComponentModel.ISupportInitialize)dgvTutores).EndInit();
             ResumeLayout(false);
@@ -156,5 +183,6 @@ namespace VeterinariaDesktop.Forms
         private Button btnExcluir;
         private Panel panel1;
         private DataGridView dgvTutores;
+        private Button btnCadastrar;
     }
 }

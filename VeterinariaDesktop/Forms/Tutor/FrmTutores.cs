@@ -38,6 +38,8 @@ namespace VeterinariaDesktop.Forms
             dgvTutores.DataSource = _tutorRepository.Buscar(busca);
         }
 
+
+        //métodos auxiliares gereais
         private Tutor ObterTutorSelecionado()
         {
             if (dgvTutores.CurrentRow == null)
@@ -60,12 +62,63 @@ namespace VeterinariaDesktop.Forms
 
             DialogResult resultado = formulario.ShowDialog(this);
 
-            MessageBox.Show($"Resultado: {resultado}");
-
             if (resultado == DialogResult.OK)
             {
                 CarregarTutores();
             }
         }
+
+        private void btnExcluir_Click(object sender, EventArgs e)
+        {
+            Tutor tutor = ObterTutorSelecionado();
+
+            if (tutor == null)
+                return;
+
+            DialogResult resposta = MessageBox.Show(
+                $"Deseja realmente excluir o tutor {tutor.Nome} {tutor.Sobrenome}?",
+                "Confirmar exclusão",
+                MessageBoxButtons.YesNo,
+                MessageBoxIcon.Question
+            );
+
+            if (resposta != DialogResult.Yes)
+                return;
+
+            try
+            {
+                bool excluido = _tutorRepository.Excluir(tutor.Id);
+
+                if (excluido)
+                {
+                    MessageBox.Show("Tutor excluído com sucesso!");
+                    CarregarTutores();
+                }
+                else
+                {
+                    MessageBox.Show("Não foi possível excluir o tutor.");
+                }
+            }
+            catch (Exception)
+            {
+                MessageBox.Show(
+                    "Não foi possível excluir este tutor. Verifique se existem pets associados a ele.",
+                    "Erro na exclusão",
+                    MessageBoxButtons.OK,
+                    MessageBoxIcon.Warning
+                );
+            }
+        }
+        private void btnCadastrar_Click(object sender, EventArgs e)
+        {
+            using (FrmCadastrarTutor formulario = new FrmCadastrarTutor())
+            {
+                if (formulario.ShowDialog() == DialogResult.OK)
+                {
+                    CarregarTutores();
+                }
+            }
+        }
     }
+
 }

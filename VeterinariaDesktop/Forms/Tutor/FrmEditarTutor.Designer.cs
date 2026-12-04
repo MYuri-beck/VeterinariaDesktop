@@ -31,7 +31,14 @@
             pnlTitulo = new Panel();
             lblTitulo = new Label();
             pnlEditar = new Panel();
+            tbxTelefone = new TextBox();
+            tbxSobrenome = new TextBox();
+            tbxCPF = new TextBox();
+            tbxNome = new TextBox();
+            lblNome = new Label();
             panel1 = new Panel();
+            tbxEndereco = new TextBox();
+            tbxEmail = new TextBox();
             panel2 = new Panel();
             btnCancelar = new Button();
             btnConfirmar = new Button();
@@ -40,20 +47,6 @@
             lblTelefone = new Label();
             lblSobrenome = new Label();
             lblCPF = new Label();
-            label2 = new Label();
-            textBox1 = new TextBox();
-            textBox3 = new TextBox();
-            textBox8 = new TextBox();
-            textBox9 = new TextBox();
-            textBox10 = new TextBox();
-            textBox11 = new TextBox();
-            label1 = new Label();
-            tbxEmail = new TextBox();
-            tbxEndereco = new TextBox();
-            tbxTelefone = new TextBox();
-            tbxSobrenome = new TextBox();
-            tbxCPF = new TextBox();
-            tbxNome = new TextBox();
             pnlTitulo.SuspendLayout();
             pnlEditar.SuspendLayout();
             panel1.SuspendLayout();
@@ -80,40 +73,85 @@
             // 
             // pnlEditar
             // 
-            pnlEditar.Controls.Add(panel1);
-            pnlEditar.Controls.Add(label1);
-            pnlEditar.Controls.Add(tbxEmail);
-            pnlEditar.Controls.Add(tbxEndereco);
             pnlEditar.Controls.Add(tbxTelefone);
             pnlEditar.Controls.Add(tbxSobrenome);
             pnlEditar.Controls.Add(tbxCPF);
             pnlEditar.Controls.Add(tbxNome);
+            pnlEditar.Controls.Add(lblNome);
+            pnlEditar.Controls.Add(panel1);
             pnlEditar.Dock = DockStyle.Fill;
             pnlEditar.Location = new Point(0, 51);
             pnlEditar.Name = "pnlEditar";
             pnlEditar.Size = new Size(800, 399);
             pnlEditar.TabIndex = 1;
             // 
+            // tbxTelefone
+            // 
+            tbxTelefone.Location = new Point(424, 169);
+            tbxTelefone.Name = "tbxTelefone";
+            tbxTelefone.Size = new Size(338, 23);
+            tbxTelefone.TabIndex = 5;
+            // 
+            // tbxSobrenome
+            // 
+            tbxSobrenome.Location = new Point(424, 99);
+            tbxSobrenome.Name = "tbxSobrenome";
+            tbxSobrenome.Size = new Size(338, 23);
+            tbxSobrenome.TabIndex = 4;
+            // 
+            // tbxCPF
+            // 
+            tbxCPF.Location = new Point(34, 169);
+            tbxCPF.Name = "tbxCPF";
+            tbxCPF.Size = new Size(338, 23);
+            tbxCPF.TabIndex = 2;
+            tbxCPF.TextChanged += tbxCPF_TextChanged;
+            // 
+            // tbxNome
+            // 
+            tbxNome.Location = new Point(34, 99);
+            tbxNome.Name = "tbxNome";
+            tbxNome.Size = new Size(338, 23);
+            tbxNome.TabIndex = 0;
+            // 
+            // lblNome
+            // 
+            lblNome.AutoSize = true;
+            lblNome.Location = new Point(34, 81);
+            lblNome.Name = "lblNome";
+            lblNome.Size = new Size(40, 15);
+            lblNome.TabIndex = 9;
+            lblNome.Text = "Nome";
+            // 
             // panel1
             // 
+            panel1.Controls.Add(tbxEndereco);
+            panel1.Controls.Add(tbxEmail);
             panel1.Controls.Add(panel2);
             panel1.Controls.Add(lblEmail);
             panel1.Controls.Add(lblEndereco);
             panel1.Controls.Add(lblTelefone);
             panel1.Controls.Add(lblSobrenome);
             panel1.Controls.Add(lblCPF);
-            panel1.Controls.Add(label2);
-            panel1.Controls.Add(textBox1);
-            panel1.Controls.Add(textBox3);
-            panel1.Controls.Add(textBox8);
-            panel1.Controls.Add(textBox9);
-            panel1.Controls.Add(textBox10);
-            panel1.Controls.Add(textBox11);
             panel1.Dock = DockStyle.Fill;
             panel1.Location = new Point(0, 0);
             panel1.Name = "panel1";
             panel1.Size = new Size(800, 399);
             panel1.TabIndex = 10;
+            // 
+            // tbxEndereco
+            // 
+            tbxEndereco.Location = new Point(34, 224);
+            tbxEndereco.Name = "tbxEndereco";
+            tbxEndereco.Size = new Size(728, 23);
+            tbxEndereco.TabIndex = 7;
+            // 
+            // tbxEmail
+            // 
+            tbxEmail.Location = new Point(34, 292);
+            tbxEmail.Name = "tbxEmail";
+            tbxEmail.Size = new Size(728, 23);
+            tbxEmail.TabIndex = 8;
             // 
             // panel2
             // 
@@ -190,114 +228,6 @@
             lblCPF.TabIndex = 10;
             lblCPF.Text = "CPF";
             // 
-            // label2
-            // 
-            label2.AutoSize = true;
-            label2.Location = new Point(34, 81);
-            label2.Name = "label2";
-            label2.Size = new Size(40, 15);
-            label2.TabIndex = 9;
-            label2.Text = "Nome";
-            // 
-            // textBox1
-            // 
-            textBox1.Location = new Point(34, 292);
-            textBox1.Name = "textBox1";
-            textBox1.Size = new Size(728, 23);
-            textBox1.TabIndex = 8;
-            // 
-            // textBox3
-            // 
-            textBox3.Location = new Point(34, 224);
-            textBox3.Name = "textBox3";
-            textBox3.Size = new Size(728, 23);
-            textBox3.TabIndex = 7;
-            // 
-            // textBox8
-            // 
-            textBox8.Location = new Point(424, 169);
-            textBox8.Name = "textBox8";
-            textBox8.Size = new Size(338, 23);
-            textBox8.TabIndex = 5;
-            // 
-            // textBox9
-            // 
-            textBox9.Location = new Point(424, 99);
-            textBox9.Name = "textBox9";
-            textBox9.Size = new Size(338, 23);
-            textBox9.TabIndex = 4;
-            // 
-            // textBox10
-            // 
-            textBox10.Location = new Point(34, 169);
-            textBox10.Name = "textBox10";
-            textBox10.Size = new Size(338, 23);
-            textBox10.TabIndex = 2;
-            // 
-            // textBox11
-            // 
-            textBox11.Location = new Point(34, 99);
-            textBox11.Name = "textBox11";
-            textBox11.Size = new Size(338, 23);
-            textBox11.TabIndex = 0;
-            // 
-            // label1
-            // 
-            label1.AutoSize = true;
-            label1.Location = new Point(34, 81);
-            label1.Name = "label1";
-            label1.Size = new Size(40, 15);
-            label1.TabIndex = 9;
-            label1.Text = "Nome";
-            // 
-            // tbxEmail
-            // 
-            tbxEmail.Location = new Point(34, 342);
-            tbxEmail.Name = "tbxEmail";
-            tbxEmail.Size = new Size(728, 23);
-            tbxEmail.TabIndex = 8;
-            tbxEmail.Text = "Email";
-            // 
-            // tbxEndereco
-            // 
-            tbxEndereco.Location = new Point(34, 274);
-            tbxEndereco.Name = "tbxEndereco";
-            tbxEndereco.Size = new Size(728, 23);
-            tbxEndereco.TabIndex = 7;
-            tbxEndereco.Text = "Endereço";
-            // 
-            // tbxTelefone
-            // 
-            tbxTelefone.Location = new Point(424, 169);
-            tbxTelefone.Name = "tbxTelefone";
-            tbxTelefone.Size = new Size(338, 23);
-            tbxTelefone.TabIndex = 5;
-            tbxTelefone.Text = "Telefone";
-            // 
-            // tbxSobrenome
-            // 
-            tbxSobrenome.Location = new Point(424, 99);
-            tbxSobrenome.Name = "tbxSobrenome";
-            tbxSobrenome.Size = new Size(338, 23);
-            tbxSobrenome.TabIndex = 4;
-            tbxSobrenome.Text = "Sobrenome";
-            // 
-            // tbxCPF
-            // 
-            tbxCPF.Location = new Point(34, 169);
-            tbxCPF.Name = "tbxCPF";
-            tbxCPF.Size = new Size(338, 23);
-            tbxCPF.TabIndex = 2;
-            tbxCPF.Text = "CPF";
-            // 
-            // tbxNome
-            // 
-            tbxNome.Location = new Point(34, 99);
-            tbxNome.Name = "tbxNome";
-            tbxNome.Size = new Size(338, 23);
-            tbxNome.TabIndex = 0;
-            tbxNome.Text = "Nome";
-            // 
             // FrmEditarTutor
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
@@ -337,17 +267,10 @@
         private TextBox tbxCPF;
         private TextBox tbxTelefone;
         private TextBox tbxSobrenome;
-        private Label label1;
+        private Label lblNome;
         private Panel panel1;
         private Label lblSobrenome;
         private Label lblCPF;
-        private Label label2;
-        private TextBox textBox1;
-        private TextBox textBox3;
-        private TextBox textBox8;
-        private TextBox textBox9;
-        private TextBox textBox10;
-        private TextBox textBox11;
         private Label lblEmail;
         private Label lblEndereco;
         private Label lblTelefone;

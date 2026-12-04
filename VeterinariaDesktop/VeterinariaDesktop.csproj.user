@@ -1,19 +1,22 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
   <ItemGroup>
-    <Compile Update="Forms\FrmAgendamentos.cs">
+    <Compile Update="Forms\Agendamento\FrmAgendamentos.cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Update="Forms\FrmEditarTutor.cs">
+    <Compile Update="Forms\Tutor\FrmEditarTutor.cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Update="Forms\FrmPets.cs">
+    <Compile Update="Forms\Pet\FrmPets.cs">
       <SubType>Form</SubType>
     </Compile>
     <Compile Update="Forms\FrmPrincipal.cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Update="Forms\FrmTutores.cs">
+    <Compile Update="Forms\Tutor\FrmTutores.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\Tutor\FrmCadastrarTutor.cs">
       <SubType>Form</SubType>
     </Compile>
   </ItemGroup>

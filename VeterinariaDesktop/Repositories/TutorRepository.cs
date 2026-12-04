@@ -113,6 +113,44 @@ public class TutorRepository
         int linhasAfetadas = comando.ExecuteNonQuery();
 
         return linhasAfetadas > 0;
+
+        
+    }
+
+    public bool Excluir(int id)
+    {
+        using var conexao = _connectionFactory.CreateConnection();
+        conexao.Open();
+
+        string sql = "delete from Tutor where id = @Id";
+
+        using var comando = new SqlCommand(sql, conexao);
+
+        comando.Parameters.Add("@Id", System.Data.SqlDbType.Int).Value = id;
+
+        int linhasAfetadas = comando.ExecuteNonQuery();
+        return linhasAfetadas > 0;
+    }
+
+    public bool Cadastrar(Tutor tutor)
+    {
+        using var conexao = _connectionFactory.CreateConnection();
+
+        conexao.Open();
+        string sql = "Insert Into Tutor (Nome, Sobrenome, CPF,Endereco,Telefone,Email) values (@Nome, @Sobrenome, @CPF,@Endereco,@Telefone,@Email)";
+
+        using var comando = new SqlCommand(sql, conexao);
+
+        comando.Parameters.Add("@Nome", System.Data.SqlDbType.VarChar, 50).Value = tutor.Nome;
+        comando.Parameters.Add("@Sobrenome", System.Data.SqlDbType.VarChar, 50).Value = tutor.Sobrenome;
+        comando.Parameters.Add("@CPF", System.Data.SqlDbType.VarChar, 11).Value = tutor.CPF;
+        comando.Parameters.Add("@Endereco", System.Data.SqlDbType.VarChar, 150).Value = tutor.Endereco;
+        comando.Parameters.Add("@Telefone", System.Data.SqlDbType.VarChar, 150).Value = tutor.Telefone;
+        comando.Parameters.Add("@Email", System.Data.SqlDbType.VarChar, 150).Value = tutor.Email;
+
+        int linhasAfetadas = comando.ExecuteNonQuery();
+
+        return linhasAfetadas > 0;
     }
 }
 
