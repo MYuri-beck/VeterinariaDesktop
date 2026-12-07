@@ -37,6 +37,12 @@
             button2 = new Button();
             button1 = new Button();
             panel1 = new Panel();
+            ColNome = new DataGridViewTextBoxColumn();
+            colEspecie = new DataGridViewTextBoxColumn();
+            colRaca = new DataGridViewTextBoxColumn();
+            colIdade = new DataGridViewTextBoxColumn();
+            colPeso = new DataGridViewTextBoxColumn();
+            colTutor = new DataGridViewTextBoxColumn();
             ((System.ComponentModel.ISupportInitialize)dgvPets).BeginInit();
             pnlCabecalho.SuspendLayout();
             pnlAcoes.SuspendLayout();
@@ -46,6 +52,7 @@
             // dgvPets
             // 
             dgvPets.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            dgvPets.Columns.AddRange(new DataGridViewColumn[] { ColNome, colEspecie, colRaca, colIdade, colPeso, colTutor });
             dgvPets.Dock = DockStyle.Fill;
             dgvPets.Location = new Point(0, 0);
             dgvPets.Name = "dgvPets";
@@ -85,9 +92,9 @@
             lblTitulo.AutoSize = true;
             lblTitulo.Location = new Point(12, 9);
             lblTitulo.Name = "lblTitulo";
-            lblTitulo.Size = new Size(147, 15);
+            lblTitulo.Size = new Size(129, 15);
             lblTitulo.TabIndex = 0;
-            lblTitulo.Text = "Gerenciamento de Tutores";
+            lblTitulo.Text = "Gerenciamento de Pets";
             // 
             // pnlAcoes
             // 
@@ -127,6 +134,42 @@
             panel1.Size = new Size(800, 450);
             panel1.TabIndex = 4;
             // 
+            // ColNome
+            // 
+            ColNome.DataPropertyName = "Nome";
+            ColNome.HeaderText = "Nome";
+            ColNome.Name = "ColNome";
+            // 
+            // colEspecie
+            // 
+            colEspecie.DataPropertyName = "Especie";
+            colEspecie.HeaderText = "Especie";
+            colEspecie.Name = "colEspecie";
+            // 
+            // colRaca
+            // 
+            colRaca.DataPropertyName = "Raca";
+            colRaca.HeaderText = "Raça";
+            colRaca.Name = "colRaca";
+            // 
+            // colIdade
+            // 
+            colIdade.DataPropertyName = "Idade";
+            colIdade.HeaderText = "Idade";
+            colIdade.Name = "colIdade";
+            // 
+            // colPeso
+            // 
+            colPeso.DataPropertyName = "Peso";
+            colPeso.HeaderText = "Peso";
+            colPeso.Name = "colPeso";
+            // 
+            // colTutor
+            // 
+            colTutor.DataPropertyName = "NomeTutor";
+            colTutor.HeaderText = "Tutor";
+            colTutor.Name = "colTutor";
+            // 
             // FrmPets
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
@@ -136,12 +179,18 @@
             Controls.Add(panel1);
             Name = "FrmPets";
             Text = "FrmPets";
+            Load += FrmPets_Load;
             ((System.ComponentModel.ISupportInitialize)dgvPets).EndInit();
             pnlCabecalho.ResumeLayout(false);
             pnlCabecalho.PerformLayout();
             pnlAcoes.ResumeLayout(false);
             panel1.ResumeLayout(false);
             ResumeLayout(false);
+        }
+
+        private void FrmPets_Load(object sender, EventArgs e)
+        {
+            
         }
 
         #endregion
@@ -155,5 +204,11 @@
         private Button button2;
         private Button button1;
         private Panel panel1;
+        private DataGridViewTextBoxColumn ColNome;
+        private DataGridViewTextBoxColumn colEspecie;
+        private DataGridViewTextBoxColumn colRaca;
+        private DataGridViewTextBoxColumn colIdade;
+        private DataGridViewTextBoxColumn colPeso;
+        private DataGridViewTextBoxColumn colTutor;
     }
 }

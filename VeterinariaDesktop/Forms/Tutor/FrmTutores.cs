@@ -119,6 +119,11 @@ namespace VeterinariaDesktop.Forms
                 }
             }
         }
+
+        private void dgvTutores_CellContentClick(object sender, DataGridViewCellEventArgs e)
+        {
+
+        }
     }
 
 }

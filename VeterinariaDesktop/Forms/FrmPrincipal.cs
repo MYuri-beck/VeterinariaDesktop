@@ -5,6 +5,7 @@ using System.Data;
 using System.Drawing;
 using System.Text;
 using System.Windows.Forms;
+using VeterinariaDesktop.Forms;
 
 namespace VeterinariaDesktop.Forms
 {
@@ -34,12 +35,12 @@ namespace VeterinariaDesktop.Forms
 
         private void btnPets_Click(object sender, EventArgs e)
         {
-            AbrirFormulario(new FrmPets());
+            AbrirFormulario(new FrmPet());
         }
         
         private void btnAgendamentos_Click(object sender, EventArgs e)
         {
-            AbrirFormulario(new FrmPets());
+            
         }
     }
 }

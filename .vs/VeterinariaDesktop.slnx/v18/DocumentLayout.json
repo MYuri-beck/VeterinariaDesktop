@@ -3,48 +3,60 @@
   "WorkspaceRootPath": "C:\\Users\\360420\\Desktop\\VeterinariaDesktop\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{38EA891B-4E22-9D1D-6C3D-3774296B1AAF}|VeterinariaDesktop\\VeterinariaDesktop.csproj|c:\\users\\360420\\desktop\\veterinariadesktop\\veterinariadesktop\\forms\\pet\\frmcadastrarpet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{38EA891B-4E22-9D1D-6C3D-3774296B1AAF}|VeterinariaDesktop\\VeterinariaDesktop.csproj|solutionrelative:veterinariadesktop\\forms\\pet\\frmcadastrarpet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38EA891B-4E22-9D1D-6C3D-3774296B1AAF}|VeterinariaDesktop\\VeterinariaDesktop.csproj|c:\\users\\360420\\desktop\\veterinariadesktop\\veterinariadesktop\\repositories\\petrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{38EA891B-4E22-9D1D-6C3D-3774296B1AAF}|VeterinariaDesktop\\VeterinariaDesktop.csproj|solutionrelative:veterinariadesktop\\repositories\\petrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38EA891B-4E22-9D1D-6C3D-3774296B1AAF}|VeterinariaDesktop\\VeterinariaDesktop.csproj|c:\\users\\360420\\desktop\\veterinariadesktop\\veterinariadesktop\\forms\\pet\\frmeditarpet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{38EA891B-4E22-9D1D-6C3D-3774296B1AAF}|VeterinariaDesktop\\VeterinariaDesktop.csproj|solutionrelative:veterinariadesktop\\forms\\pet\\frmeditarpet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{38EA891B-4E22-9D1D-6C3D-3774296B1AAF}|VeterinariaDesktop\\VeterinariaDesktop.csproj|c:\\users\\360420\\desktop\\veterinariadesktop\\veterinariadesktop\\forms\\tutor\\frmcadastrartutor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{38EA891B-4E22-9D1D-6C3D-3774296B1AAF}|VeterinariaDesktop\\VeterinariaDesktop.csproj|solutionrelative:veterinariadesktop\\forms\\tutor\\frmcadastrartutor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{38EA891B-4E22-9D1D-6C3D-3774296B1AAF}|VeterinariaDesktop\\VeterinariaDesktop.csproj|c:\\users\\360420\\desktop\\veterinariadesktop\\veterinariadesktop\\repositories\\tutorrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{38EA891B-4E22-9D1D-6C3D-3774296B1AAF}|VeterinariaDesktop\\VeterinariaDesktop.csproj|solutionrelative:veterinariadesktop\\repositories\\tutorrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{38EA891B-4E22-9D1D-6C3D-3774296B1AAF}|VeterinariaDesktop\\VeterinariaDesktop.csproj|c:\\users\\360420\\desktop\\veterinariadesktop\\veterinariadesktop\\forms\\tutor\\frmtutores.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{38EA891B-4E22-9D1D-6C3D-3774296B1AAF}|VeterinariaDesktop\\VeterinariaDesktop.csproj|solutionrelative:veterinariadesktop\\forms\\tutor\\frmtutores.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{38EA891B-4E22-9D1D-6C3D-3774296B1AAF}|VeterinariaDesktop\\VeterinariaDesktop.csproj|c:\\users\\360420\\desktop\\veterinariadesktop\\veterinariadesktop\\forms\\tutor\\frmtutores.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{38EA891B-4E22-9D1D-6C3D-3774296B1AAF}|VeterinariaDesktop\\VeterinariaDesktop.csproj|solutionrelative:veterinariadesktop\\forms\\tutor\\frmtutores.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{38EA891B-4E22-9D1D-6C3D-3774296B1AAF}|VeterinariaDesktop\\VeterinariaDesktop.csproj|c:\\users\\360420\\desktop\\veterinariadesktop\\veterinariadesktop\\forms\\tutor\\frmeditartutor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{38EA891B-4E22-9D1D-6C3D-3774296B1AAF}|VeterinariaDesktop\\VeterinariaDesktop.csproj|solutionrelative:veterinariadesktop\\forms\\tutor\\frmeditartutor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{38EA891B-4E22-9D1D-6C3D-3774296B1AAF}|VeterinariaDesktop\\VeterinariaDesktop.csproj|c:\\users\\360420\\desktop\\veterinariadesktop\\veterinariadesktop\\forms\\tutor\\frmcadastrartutor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
       "RelativeMoniker": "D:0:0:{38EA891B-4E22-9D1D-6C3D-3774296B1AAF}|VeterinariaDesktop\\VeterinariaDesktop.csproj|solutionrelative:veterinariadesktop\\forms\\tutor\\frmcadastrartutor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{38EA891B-4E22-9D1D-6C3D-3774296B1AAF}|VeterinariaDesktop\\VeterinariaDesktop.csproj|c:\\users\\360420\\desktop\\veterinariadesktop\\veterinariadesktop\\forms\\tutor\\frmcadastrartutor.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{38EA891B-4E22-9D1D-6C3D-3774296B1AAF}|VeterinariaDesktop\\VeterinariaDesktop.csproj|solutionrelative:veterinariadesktop\\forms\\tutor\\frmcadastrartutor.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{38EA891B-4E22-9D1D-6C3D-3774296B1AAF}|VeterinariaDesktop\\VeterinariaDesktop.csproj|c:\\users\\360420\\desktop\\veterinariadesktop\\veterinariadesktop\\forms\\pet\\frmpet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{38EA891B-4E22-9D1D-6C3D-3774296B1AAF}|VeterinariaDesktop\\VeterinariaDesktop.csproj|solutionrelative:veterinariadesktop\\forms\\pet\\frmpet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{38EA891B-4E22-9D1D-6C3D-3774296B1AAF}|VeterinariaDesktop\\VeterinariaDesktop.csproj|c:\\users\\360420\\desktop\\veterinariadesktop\\veterinariadesktop\\forms\\tutor\\frmeditartutor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{38EA891B-4E22-9D1D-6C3D-3774296B1AAF}|VeterinariaDesktop\\VeterinariaDesktop.csproj|solutionrelative:veterinariadesktop\\forms\\tutor\\frmeditartutor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+      "AbsoluteMoniker": "D:0:0:{38EA891B-4E22-9D1D-6C3D-3774296B1AAF}|VeterinariaDesktop\\VeterinariaDesktop.csproj|c:\\users\\360420\\desktop\\veterinariadesktop\\veterinariadesktop\\forms\\pet\\frmpet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{38EA891B-4E22-9D1D-6C3D-3774296B1AAF}|VeterinariaDesktop\\VeterinariaDesktop.csproj|solutionrelative:veterinariadesktop\\forms\\pet\\frmpet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{38EA891B-4E22-9D1D-6C3D-3774296B1AAF}|VeterinariaDesktop\\VeterinariaDesktop.csproj|c:\\users\\360420\\desktop\\veterinariadesktop\\veterinariadesktop\\validators\\tutorvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{38EA891B-4E22-9D1D-6C3D-3774296B1AAF}|VeterinariaDesktop\\VeterinariaDesktop.csproj|solutionrelative:veterinariadesktop\\validators\\tutorvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{38EA891B-4E22-9D1D-6C3D-3774296B1AAF}|VeterinariaDesktop\\VeterinariaDesktop.csproj|c:\\users\\360420\\desktop\\veterinariadesktop\\veterinariadesktop\\forms\\pet\\frmeditarpet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{38EA891B-4E22-9D1D-6C3D-3774296B1AAF}|VeterinariaDesktop\\VeterinariaDesktop.csproj|solutionrelative:veterinariadesktop\\forms\\pet\\frmeditarpet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{38EA891B-4E22-9D1D-6C3D-3774296B1AAF}|VeterinariaDesktop\\VeterinariaDesktop.csproj|c:\\users\\360420\\desktop\\veterinariadesktop\\veterinariadesktop\\helpers\\cpfhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{38EA891B-4E22-9D1D-6C3D-3774296B1AAF}|VeterinariaDesktop\\VeterinariaDesktop.csproj|solutionrelative:veterinariadesktop\\helpers\\cpfhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{38EA891B-4E22-9D1D-6C3D-3774296B1AAF}|VeterinariaDesktop\\VeterinariaDesktop.csproj|c:\\users\\360420\\desktop\\veterinariadesktop\\veterinariadesktop\\forms\\pet\\frmeditarpet.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{38EA891B-4E22-9D1D-6C3D-3774296B1AAF}|VeterinariaDesktop\\VeterinariaDesktop.csproj|solutionrelative:veterinariadesktop\\forms\\pet\\frmeditarpet.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{20598256-DD7E-464D-BB06-BB748BC6DE63}|VeterinariaDesktop\\VeterinariaDesktop.csproj|C:\\Users\\360420\\Desktop\\VeterinariaDesktop\\veterinariadesktop\\forms\\frmtutores.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{20598256-DD7E-464D-BB06-BB748BC6DE63}|VeterinariaDesktop\\VeterinariaDesktop.csproj|solutionrelative:veterinariadesktop\\forms\\frmtutores.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+      "AbsoluteMoniker": "D:0:0:{38EA891B-4E22-9D1D-6C3D-3774296B1AAF}|VeterinariaDesktop\\VeterinariaDesktop.csproj|c:\\users\\360420\\desktop\\veterinariadesktop\\veterinariadesktop\\forms\\tutor\\frmtutores.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{38EA891B-4E22-9D1D-6C3D-3774296B1AAF}|VeterinariaDesktop\\VeterinariaDesktop.csproj|solutionrelative:veterinariadesktop\\forms\\tutor\\frmtutores.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38EA891B-4E22-9D1D-6C3D-3774296B1AAF}|VeterinariaDesktop\\VeterinariaDesktop.csproj|c:\\users\\360420\\desktop\\veterinariadesktop\\veterinariadesktop\\forms\\tutor\\frmeditartutor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{38EA891B-4E22-9D1D-6C3D-3774296B1AAF}|VeterinariaDesktop\\VeterinariaDesktop.csproj|solutionrelative:veterinariadesktop\\forms\\tutor\\frmeditartutor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38EA891B-4E22-9D1D-6C3D-3774296B1AAF}|VeterinariaDesktop\\VeterinariaDesktop.csproj|c:\\users\\360420\\desktop\\veterinariadesktop\\veterinariadesktop\\forms\\tutor\\frmeditartutor.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{38EA891B-4E22-9D1D-6C3D-3774296B1AAF}|VeterinariaDesktop\\VeterinariaDesktop.csproj|solutionrelative:veterinariadesktop\\forms\\tutor\\frmeditartutor.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38EA891B-4E22-9D1D-6C3D-3774296B1AAF}|VeterinariaDesktop\\VeterinariaDesktop.csproj|c:\\users\\360420\\desktop\\veterinariadesktop\\veterinariadesktop\\forms\\frmprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{38EA891B-4E22-9D1D-6C3D-3774296B1AAF}|VeterinariaDesktop\\VeterinariaDesktop.csproj|solutionrelative:veterinariadesktop\\forms\\frmprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38EA891B-4E22-9D1D-6C3D-3774296B1AAF}|VeterinariaDesktop\\VeterinariaDesktop.csproj|c:\\users\\360420\\desktop\\veterinariadesktop\\veterinariadesktop\\forms\\pet\\frmcadastrarpet.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{38EA891B-4E22-9D1D-6C3D-3774296B1AAF}|VeterinariaDesktop\\VeterinariaDesktop.csproj|solutionrelative:veterinariadesktop\\forms\\pet\\frmcadastrarpet.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -54,7 +66,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 4,
+          "SelectedChildIndex": 1,
           "Children": [
             {
               "$type": "Bookmark",
@@ -62,151 +74,194 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "FrmEditarTutor.cs",
-              "DocumentMoniker": "C:\\Users\\360420\\Desktop\\VeterinariaDesktop\\VeterinariaDesktop\\Forms\\Tutor\\FrmEditarTutor.cs",
-              "RelativeDocumentMoniker": "VeterinariaDesktop\\Forms\\Tutor\\FrmEditarTutor.cs",
-              "ToolTip": "C:\\Users\\360420\\Desktop\\VeterinariaDesktop\\VeterinariaDesktop\\Forms\\Tutor\\FrmEditarTutor.cs",
-              "RelativeToolTip": "VeterinariaDesktop\\Forms\\Tutor\\FrmEditarTutor.cs",
-              "ViewState": "AgIAACgAAAAAAAAAAAAcwEoAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-04T16:13:46.723Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "FrmTutores.cs [Projeto]",
-              "DocumentMoniker": "C:\\Users\\360420\\Desktop\\VeterinariaDesktop\\VeterinariaDesktop\\Forms\\Tutor\\FrmTutores.cs",
-              "RelativeDocumentMoniker": "VeterinariaDesktop\\Forms\\Tutor\\FrmTutores.cs",
-              "ToolTip": "C:\\Users\\360420\\Desktop\\VeterinariaDesktop\\VeterinariaDesktop\\Forms\\Tutor\\FrmTutores.cs [Projeto]",
-              "RelativeToolTip": "VeterinariaDesktop\\Forms\\Tutor\\FrmTutores.cs [Projeto]",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-04T16:45:43.501Z",
-              "EditorCaption": " [Projeto]",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "FrmTutores.cs",
-              "DocumentMoniker": "C:\\Users\\360420\\Desktop\\VeterinariaDesktop\\VeterinariaDesktop\\Forms\\Tutor\\FrmTutores.cs",
-              "RelativeDocumentMoniker": "VeterinariaDesktop\\Forms\\Tutor\\FrmTutores.cs",
-              "ToolTip": "C:\\Users\\360420\\Desktop\\VeterinariaDesktop\\VeterinariaDesktop\\Forms\\Tutor\\FrmTutores.cs",
-              "RelativeToolTip": "VeterinariaDesktop\\Forms\\Tutor\\FrmTutores.cs",
-              "ViewState": "AgIAAGUAAAAAAAAAAAAAwA0AAAAZAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-02T23:41:15.275Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "FrmCadastrarTutor.cs",
-              "DocumentMoniker": "C:\\Users\\360420\\Desktop\\VeterinariaDesktop\\VeterinariaDesktop\\Forms\\Tutor\\FrmCadastrarTutor.cs",
-              "RelativeDocumentMoniker": "VeterinariaDesktop\\Forms\\Tutor\\FrmCadastrarTutor.cs",
-              "ToolTip": "C:\\Users\\360420\\Desktop\\VeterinariaDesktop\\VeterinariaDesktop\\Forms\\Tutor\\FrmCadastrarTutor.cs",
-              "RelativeToolTip": "VeterinariaDesktop\\Forms\\Tutor\\FrmCadastrarTutor.cs",
-              "ViewState": "AgIAABAAAAAAAAAAAAAgwEEAAAAoAAAAAAAAAA==",
+              "Title": "FrmCadastrarPet.cs [Projeto]",
+              "DocumentMoniker": "C:\\Users\\360420\\Desktop\\VeterinariaDesktop\\VeterinariaDesktop\\Forms\\Pet\\FrmCadastrarPet.cs",
+              "RelativeDocumentMoniker": "VeterinariaDesktop\\Forms\\Pet\\FrmCadastrarPet.cs",
+              "ToolTip": "C:\\Users\\360420\\Desktop\\VeterinariaDesktop\\VeterinariaDesktop\\Forms\\Pet\\FrmCadastrarPet.cs [Projeto]",
+              "RelativeToolTip": "VeterinariaDesktop\\Forms\\Pet\\FrmCadastrarPet.cs [Projeto]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-04T18:41:51.554Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "FrmEditarTutor.cs [Projeto]",
-              "DocumentMoniker": "C:\\Users\\360420\\Desktop\\VeterinariaDesktop\\VeterinariaDesktop\\Forms\\Tutor\\FrmEditarTutor.cs",
-              "RelativeDocumentMoniker": "VeterinariaDesktop\\Forms\\Tutor\\FrmEditarTutor.cs",
-              "ToolTip": "C:\\Users\\360420\\Desktop\\VeterinariaDesktop\\VeterinariaDesktop\\Forms\\Tutor\\FrmEditarTutor.cs [Projeto]",
-              "RelativeToolTip": "VeterinariaDesktop\\Forms\\Tutor\\FrmEditarTutor.cs [Projeto]",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-04T16:28:59.382Z",
+              "WhenOpened": "2026-12-07T20:33:43.165Z",
               "EditorCaption": " [Projeto]",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "FrmCadastrarTutor.Designer.cs",
-              "DocumentMoniker": "C:\\Users\\360420\\Desktop\\VeterinariaDesktop\\VeterinariaDesktop\\Forms\\Tutor\\FrmCadastrarTutor.Designer.cs",
-              "RelativeDocumentMoniker": "VeterinariaDesktop\\Forms\\Tutor\\FrmCadastrarTutor.Designer.cs",
-              "ToolTip": "C:\\Users\\360420\\Desktop\\VeterinariaDesktop\\VeterinariaDesktop\\Forms\\Tutor\\FrmCadastrarTutor.Designer.cs",
-              "RelativeToolTip": "VeterinariaDesktop\\Forms\\Tutor\\FrmCadastrarTutor.Designer.cs",
-              "ViewState": "AgIAACUAAAAAAAAAAAAewDwAAAAwAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-04T19:33:37.243Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "TutorRepository.cs",
-              "DocumentMoniker": "C:\\Users\\360420\\Desktop\\VeterinariaDesktop\\VeterinariaDesktop\\Repositories\\TutorRepository.cs",
-              "RelativeDocumentMoniker": "VeterinariaDesktop\\Repositories\\TutorRepository.cs",
-              "ToolTip": "C:\\Users\\360420\\Desktop\\VeterinariaDesktop\\VeterinariaDesktop\\Repositories\\TutorRepository.cs",
-              "RelativeToolTip": "VeterinariaDesktop\\Repositories\\TutorRepository.cs",
-              "ViewState": "AgIAAH0AAAAAAAAAAAAMwIYAAAAVAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-04T16:14:24.427Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 4,
               "Title": "FrmCadastrarTutor.cs [Projeto]",
               "DocumentMoniker": "C:\\Users\\360420\\Desktop\\VeterinariaDesktop\\VeterinariaDesktop\\Forms\\Tutor\\FrmCadastrarTutor.cs",
               "RelativeDocumentMoniker": "VeterinariaDesktop\\Forms\\Tutor\\FrmCadastrarTutor.cs",
               "ToolTip": "C:\\Users\\360420\\Desktop\\VeterinariaDesktop\\VeterinariaDesktop\\Forms\\Tutor\\FrmCadastrarTutor.cs [Projeto]",
               "RelativeToolTip": "VeterinariaDesktop\\Forms\\Tutor\\FrmCadastrarTutor.cs [Projeto]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-04T17:20:26.648Z",
+              "WhenOpened": "2026-12-07T19:52:02.579Z",
               "EditorCaption": " [Projeto]",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
-              "Title": "CpfHelper.cs",
-              "DocumentMoniker": "C:\\Users\\360420\\Desktop\\VeterinariaDesktop\\VeterinariaDesktop\\Helpers\\CpfHelper.cs",
-              "RelativeDocumentMoniker": "VeterinariaDesktop\\Helpers\\CpfHelper.cs",
-              "ToolTip": "C:\\Users\\360420\\Desktop\\VeterinariaDesktop\\VeterinariaDesktop\\Helpers\\CpfHelper.cs",
-              "RelativeToolTip": "VeterinariaDesktop\\Helpers\\CpfHelper.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAIwCAAAAAAAAAAAAAAAA==",
+              "DocumentIndex": 1,
+              "Title": "PetRepository.cs",
+              "DocumentMoniker": "C:\\Users\\360420\\Desktop\\VeterinariaDesktop\\VeterinariaDesktop\\Repositories\\PetRepository.cs",
+              "RelativeDocumentMoniker": "VeterinariaDesktop\\Repositories\\PetRepository.cs",
+              "ToolTip": "C:\\Users\\360420\\Desktop\\VeterinariaDesktop\\VeterinariaDesktop\\Repositories\\PetRepository.cs",
+              "RelativeToolTip": "VeterinariaDesktop\\Repositories\\PetRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-04T18:51:28.209Z",
+              "WhenOpened": "2026-12-07T17:02:22.037Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "FrmPet.cs [Projeto]",
+              "DocumentMoniker": "C:\\Users\\360420\\Desktop\\VeterinariaDesktop\\VeterinariaDesktop\\Forms\\Pet\\FrmPet.cs",
+              "RelativeDocumentMoniker": "VeterinariaDesktop\\Forms\\Pet\\FrmPet.cs",
+              "ToolTip": "C:\\Users\\360420\\Desktop\\VeterinariaDesktop\\VeterinariaDesktop\\Forms\\Pet\\FrmPet.cs [Projeto]",
+              "RelativeToolTip": "VeterinariaDesktop\\Forms\\Pet\\FrmPet.cs [Projeto]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T17:31:49.174Z",
+              "EditorCaption": " [Projeto]",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "FrmEditarPet.cs [Projeto]",
+              "DocumentMoniker": "C:\\Users\\360420\\Desktop\\VeterinariaDesktop\\VeterinariaDesktop\\Forms\\Pet\\FrmEditarPet.cs",
+              "RelativeDocumentMoniker": "VeterinariaDesktop\\Forms\\Pet\\FrmEditarPet.cs",
+              "ToolTip": "C:\\Users\\360420\\Desktop\\VeterinariaDesktop\\VeterinariaDesktop\\Forms\\Pet\\FrmEditarPet.cs [Projeto]",
+              "RelativeToolTip": "VeterinariaDesktop\\Forms\\Pet\\FrmEditarPet.cs [Projeto]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T17:00:05.974Z",
+              "EditorCaption": " [Projeto]",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "FrmEditarTutor.cs",
+              "DocumentMoniker": "C:\\Users\\360420\\Desktop\\VeterinariaDesktop\\VeterinariaDesktop\\Forms\\Tutor\\FrmEditarTutor.cs",
+              "RelativeDocumentMoniker": "VeterinariaDesktop\\Forms\\Tutor\\FrmEditarTutor.cs",
+              "ToolTip": "C:\\Users\\360420\\Desktop\\VeterinariaDesktop\\VeterinariaDesktop\\Forms\\Tutor\\FrmEditarTutor.cs",
+              "RelativeToolTip": "VeterinariaDesktop\\Forms\\Tutor\\FrmEditarTutor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T16:51:18.172Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "FrmCadastrarTutor.cs",
+              "DocumentMoniker": "C:\\Users\\360420\\Desktop\\VeterinariaDesktop\\VeterinariaDesktop\\Forms\\Tutor\\FrmCadastrarTutor.cs",
+              "RelativeDocumentMoniker": "VeterinariaDesktop\\Forms\\Tutor\\FrmCadastrarTutor.cs",
+              "ToolTip": "C:\\Users\\360420\\Desktop\\VeterinariaDesktop\\VeterinariaDesktop\\Forms\\Tutor\\FrmCadastrarTutor.cs",
+              "RelativeToolTip": "VeterinariaDesktop\\Forms\\Tutor\\FrmCadastrarTutor.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAowBYAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T17:48:38.118Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FrmEditarPet.cs",
+              "DocumentMoniker": "C:\\Users\\360420\\Desktop\\VeterinariaDesktop\\VeterinariaDesktop\\Forms\\Pet\\FrmEditarPet.cs",
+              "RelativeDocumentMoniker": "VeterinariaDesktop\\Forms\\Pet\\FrmEditarPet.cs",
+              "ToolTip": "C:\\Users\\360420\\Desktop\\VeterinariaDesktop\\VeterinariaDesktop\\Forms\\Pet\\FrmEditarPet.cs",
+              "RelativeToolTip": "VeterinariaDesktop\\Forms\\Pet\\FrmEditarPet.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T16:49:11.285Z",
               "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
               "DocumentIndex": 8,
-              "Title": "TutorValidator.cs",
-              "DocumentMoniker": "C:\\Users\\360420\\Desktop\\VeterinariaDesktop\\VeterinariaDesktop\\Validators\\TutorValidator.cs",
-              "RelativeDocumentMoniker": "VeterinariaDesktop\\Validators\\TutorValidator.cs",
-              "ToolTip": "C:\\Users\\360420\\Desktop\\VeterinariaDesktop\\VeterinariaDesktop\\Validators\\TutorValidator.cs",
-              "RelativeToolTip": "VeterinariaDesktop\\Validators\\TutorValidator.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "Title": "FrmEditarPet.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\360420\\Desktop\\VeterinariaDesktop\\VeterinariaDesktop\\Forms\\Pet\\FrmEditarPet.Designer.cs",
+              "RelativeDocumentMoniker": "VeterinariaDesktop\\Forms\\Pet\\FrmEditarPet.Designer.cs",
+              "ToolTip": "C:\\Users\\360420\\Desktop\\VeterinariaDesktop\\VeterinariaDesktop\\Forms\\Pet\\FrmEditarPet.Designer.cs",
+              "RelativeToolTip": "VeterinariaDesktop\\Forms\\Pet\\FrmEditarPet.Designer.cs",
+              "ViewState": "AgIAAPgAAAAAAAAAAAAowAgBAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-04T19:18:30.347Z",
+              "WhenOpened": "2026-12-07T17:34:49.693Z",
               "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
-              "Title": "FrmTutores.cs [Projeto]",
-              "DocumentMoniker": "C:\\Users\\360420\\Desktop\\VeterinariaDesktop\\VeterinariaDesktop\\Forms\\FrmTutores.cs",
-              "RelativeDocumentMoniker": "VeterinariaDesktop\\Forms\\FrmTutores.cs",
-              "ToolTip": "C:\\Users\\360420\\Desktop\\VeterinariaDesktop\\VeterinariaDesktop\\Forms\\FrmTutores.cs [Projeto]",
-              "RelativeToolTip": "VeterinariaDesktop\\Forms\\FrmTutores.cs [Projeto]",
+              "DocumentIndex": 6,
+              "Title": "FrmPet.cs",
+              "DocumentMoniker": "C:\\Users\\360420\\Desktop\\VeterinariaDesktop\\VeterinariaDesktop\\Forms\\Pet\\FrmPet.cs",
+              "RelativeDocumentMoniker": "VeterinariaDesktop\\Forms\\Pet\\FrmPet.cs",
+              "ToolTip": "C:\\Users\\360420\\Desktop\\VeterinariaDesktop\\VeterinariaDesktop\\Forms\\Pet\\FrmPet.cs",
+              "RelativeToolTip": "VeterinariaDesktop\\Forms\\Pet\\FrmPet.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAkAAAAZAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-02T22:59:50.535Z",
+              "WhenOpened": "2026-12-07T17:01:15.174Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "FrmTutores.cs",
+              "DocumentMoniker": "C:\\Users\\360420\\Desktop\\VeterinariaDesktop\\VeterinariaDesktop\\Forms\\Tutor\\FrmTutores.cs",
+              "RelativeDocumentMoniker": "VeterinariaDesktop\\Forms\\Tutor\\FrmTutores.cs",
+              "ToolTip": "C:\\Users\\360420\\Desktop\\VeterinariaDesktop\\VeterinariaDesktop\\Forms\\Tutor\\FrmTutores.cs",
+              "RelativeToolTip": "VeterinariaDesktop\\Forms\\Tutor\\FrmTutores.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAAAwwDkAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T17:00:48.415Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "FrmPrincipal.cs",
+              "DocumentMoniker": "C:\\Users\\360420\\Desktop\\VeterinariaDesktop\\VeterinariaDesktop\\Forms\\FrmPrincipal.cs",
+              "RelativeDocumentMoniker": "VeterinariaDesktop\\Forms\\FrmPrincipal.cs",
+              "ToolTip": "C:\\Users\\360420\\Desktop\\VeterinariaDesktop\\VeterinariaDesktop\\Forms\\FrmPrincipal.cs",
+              "RelativeToolTip": "VeterinariaDesktop\\Forms\\FrmPrincipal.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T17:00:34.825Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "FrmEditarTutor.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\360420\\Desktop\\VeterinariaDesktop\\VeterinariaDesktop\\Forms\\Tutor\\FrmEditarTutor.Designer.cs",
+              "RelativeDocumentMoniker": "VeterinariaDesktop\\Forms\\Tutor\\FrmEditarTutor.Designer.cs",
+              "ToolTip": "C:\\Users\\360420\\Desktop\\VeterinariaDesktop\\VeterinariaDesktop\\Forms\\Tutor\\FrmEditarTutor.Designer.cs",
+              "RelativeToolTip": "VeterinariaDesktop\\Forms\\Tutor\\FrmEditarTutor.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T16:53:00.189Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "FrmCadastrarPet.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\360420\\Desktop\\VeterinariaDesktop\\VeterinariaDesktop\\Forms\\Pet\\FrmCadastrarPet.Designer.cs",
+              "RelativeDocumentMoniker": "VeterinariaDesktop\\Forms\\Pet\\FrmCadastrarPet.Designer.cs",
+              "ToolTip": "C:\\Users\\360420\\Desktop\\VeterinariaDesktop\\VeterinariaDesktop\\Forms\\Pet\\FrmCadastrarPet.Designer.cs",
+              "RelativeToolTip": "VeterinariaDesktop\\Forms\\Pet\\FrmCadastrarPet.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T16:53:05.068Z",
+              "EditorCaption": "",
               "OwnerCaption": "%2"
             }
           ]
