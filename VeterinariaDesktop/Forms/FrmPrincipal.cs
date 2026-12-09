@@ -37,10 +37,12 @@ namespace VeterinariaDesktop.Forms
         {
             AbrirFormulario(new FrmPet());
         }
-        
+
         private void btnAgendamentos_Click(object sender, EventArgs e)
         {
-            
+            AbrirFormulario(new FrmAgendamento());
         }
+
+        
     }
 }

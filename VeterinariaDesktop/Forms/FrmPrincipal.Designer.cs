@@ -30,7 +30,7 @@
         {
             pnlMenu = new Panel();
             button1 = new Button();
-            button2 = new Button();
+            btnAgendamentos = new Button();
             btnPets = new Button();
             btnTutores = new Button();
             lblTitulo = new Label();
@@ -45,7 +45,7 @@
             // 
             pnlMenu.BackColor = Color.Indigo;
             pnlMenu.Controls.Add(button1);
-            pnlMenu.Controls.Add(button2);
+            pnlMenu.Controls.Add(btnAgendamentos);
             pnlMenu.Controls.Add(btnPets);
             pnlMenu.Controls.Add(btnTutores);
             pnlMenu.Controls.Add(lblTitulo);
@@ -63,19 +63,20 @@
             button1.Name = "button1";
             button1.Size = new Size(180, 40);
             button1.TabIndex = 5;
-            button1.Text = "Agendamentos";
+            button1.Text = "Sair";
             button1.UseVisualStyleBackColor = false;
             // 
-            // button2
+            // btnAgendamentos
             // 
-            button2.BackColor = Color.MediumPurple;
-            button2.FlatStyle = FlatStyle.Flat;
-            button2.Location = new Point(20, 193);
-            button2.Name = "button2";
-            button2.Size = new Size(180, 40);
-            button2.TabIndex = 4;
-            button2.Text = "Agendamentos";
-            button2.UseVisualStyleBackColor = false;
+            btnAgendamentos.BackColor = Color.MediumPurple;
+            btnAgendamentos.FlatStyle = FlatStyle.Flat;
+            btnAgendamentos.Location = new Point(20, 193);
+            btnAgendamentos.Name = "btnAgendamentos";
+            btnAgendamentos.Size = new Size(180, 40);
+            btnAgendamentos.TabIndex = 4;
+            btnAgendamentos.Text = "Agendamentos";
+            btnAgendamentos.UseVisualStyleBackColor = false;
+            btnAgendamentos.Click += btnAgendamentos_Click;
             // 
             // btnPets
             // 
@@ -167,7 +168,7 @@
         private Panel pnlMenu;
         private Label lblTitulo;
         private Button button1;
-        private Button button2;
+        private Button btnAgendamentos;
         private Button btnPets;
         private Button btnTutores;
         private Panel pnlConteudo;

@@ -1,6 +1,7 @@
 ﻿
 using Microsoft.Data.SqlClient;
 using System.Collections.Generic;
+using System.Data;
 using VeterinariaDesktop.Data;
 using VeterinariaDesktop.Models;
 
@@ -165,55 +166,37 @@ namespace VeterinariaDesktop.Repositories
         {
             List<Pet> pets = new List<Pet>();
 
-            using var conexao = _connectionFactory.CreateConnection();
-            conexao.Open();
-
-            string sql = @"
-        SELECT
-            P.Id,
-            P.Nome,
-            P.Idade,
-            P.Especie,
-            P.Raca,
-            P.Cor,
-            P.Peso,
-            P.TipoPelagem,
-            P.fk_Tutor_Id,
-            T.Nome AS NomeTutor,
-            T.Sobrenome AS SobrenomeTutor
-        FROM Pet P
-        INNER JOIN Tutor T ON P.fk_Tutor_Id = T.Id
-        WHERE T.CPF LIKE @CPF";
-
-            using var comando = new SqlCommand(sql, conexao);
-
-            comando.Parameters.Add("@CPF", System.Data.SqlDbType.VarChar, 20)
-    .Value = $"%{cpf}%";
-
-            using SqlDataReader reader = comando.ExecuteReader();
-
-            while (reader.Read())
+            using (SqlConnection conexao = _connectionFactory.CreateConnection())
             {
-                Pet pet = new Pet
+                conexao.Open();
+
+                string sql = @"
+            SELECT P.*, T.Nome AS NomeTutor, T.Sobrenome AS SobrenomeTutor
+            FROM Pet P
+            INNER JOIN Tutor T ON P.fk_Tutor_Id = T.Id
+            WHERE T.CPF LIKE @Cpf
+            ORDER BY P.Nome";
+
+                using (SqlCommand comando = new SqlCommand(sql, conexao))
                 {
-                    Id = reader.GetInt32(reader.GetOrdinal("Id")),
-                    Nome = reader["Nome"] as string ?? string.Empty,
-                    Idade = reader.GetInt32(reader.GetOrdinal("Idade")),
-                    Especie = reader["Especie"] as string ?? string.Empty,
-                    Raca = reader["Raca"] as string ?? string.Empty,
-                    Cor = reader["Cor"] as string ?? string.Empty,
-                    Peso = reader.GetDecimal(reader.GetOrdinal("Peso")),
-                    TipoPelagem = reader["TipoPelagem"] as string ?? string.Empty,
-                    fk_Tutor_Id = reader.GetInt32(reader.GetOrdinal("fk_Tutor_Id")),
+                    comando.Parameters.Add("@Cpf", SqlDbType.VarChar, 11)
+                        .Value = $"%{cpf}%";
 
-                    Tutor = new Tutor
+                    using (SqlDataReader reader = comando.ExecuteReader())
                     {
-                        Nome = reader["NomeTutor"] as string ?? string.Empty,
-                        Sobrenome = reader["SobrenomeTutor"] as string ?? string.Empty
-                    }
-                };
+                        while (reader.Read())
+                        {
+                            Pet pet = new Pet
+                            {
+                                Id = reader.GetInt32(reader.GetOrdinal("Id")),
+                                Nome = reader.GetString(reader.GetOrdinal("Nome")),
+                                fk_Tutor_Id = reader.GetInt32(reader.GetOrdinal("fk_Tutor_Id"))
+                            };
 
-                pets.Add(pet);
+                            pets.Add(pet);
+                        }
+                    }
+                }
             }
 
             return pets;
